@@ -151,6 +151,7 @@ export class Agent extends DurableObject<Env> {
         hypeSide: HYPE_SYMS.has(sym0) ? 0 : HYPE_SYMS.has(sym1) ? 1 : -1, src,
       });
     });
+    if (!pools.length) return { pools: 0 }; // DEX Screener hiccup: keep the last good read
     // 4. the agent: one model position per pool, recentered when price leaves the range
     const dt = s.updated ? Math.min(now - s.updated, 900) : 0;
     for (const p of pools) {

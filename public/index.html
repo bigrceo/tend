@@ -11,41 +11,42 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0c0b;--bg2:#101412;--ink:#ecebe4;--mute:#8d958f;--dim:#56605a;--line:#1d2421;--leaf:#a6e3a1;--leaf2:#5fbf7a;--band:rgba(166,227,161,.09);--warn:#e8b86a;--red:#e07a6a}
+:root{--bg:#0a0c0b;--bg2:#101412;--ink:#ecebe4;--mute:#8d958f;--dim:#56605a;--line:#1d2421;--leaf:#7d97ff;--leaf2:#2f5bff;--band:rgba(47,91,255,.14);--warn:#e8b86a;--red:#e07a6a}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body{background:var(--bg)}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.brand{display:flex;align-items:center;gap:10px;font:400 27px "Instrument Serif",serif;letter-spacing:.2px}
+.brand{display:flex;align-items:center;gap:10px;font:600 24px "Chakra Petch",sans-serif;letter-spacing:.2px}
 .brand svg{width:22px;height:22px}
+.sig{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:13px;margin-bottom:14px}.sig svg{width:20px;height:20px}
 nav .links{display:flex;gap:30px;color:var(--mute);font-size:14px}
 nav .links a:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 20px;border-radius:999px;font-weight:500;font-size:14px;transition:.15s}
-.btn.solid{background:var(--leaf);color:#0b130c}.btn.solid:hover{background:#c0f0bb}
+.btn.solid{background:var(--leaf2);color:#fff}.btn.solid:hover{background:#4a72ff}
 .btn.ghost{color:var(--ink);box-shadow:inset 0 0 0 1px #2c3531}.btn.ghost:hover{box-shadow:inset 0 0 0 1px #4a5650}
 header{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center;padding:70px 0 40px}
-h1{font:400 76px/1.0 "Instrument Serif",serif;letter-spacing:-1.2px}
+h1{font:600 68px/1.02 "Chakra Petch",sans-serif;letter-spacing:-1.2px}
 h1 em{color:var(--leaf);font-style:italic}
 .lede{margin:26px 0 34px;color:#bfc4bd;font-size:18px;max-width:31em}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.chart{position:relative;background:linear-gradient(180deg,#0f1412,#0b0e0c);border-radius:22px;padding:22px 22px 16px;box-shadow:0 30px 80px -30px rgba(95,191,122,.18),inset 0 0 0 1px #18201c}
+.chart{position:relative;background:linear-gradient(180deg,#0f1412,#0b0e0c);border-radius:22px;padding:22px 22px 16px;box-shadow:0 30px 80px -30px rgba(47,91,255,.3),inset 0 0 0 1px #18201c}
 .chart .top{display:flex;justify-content:space-between;align-items:baseline}
-.chart .pair{font:400 26px "Instrument Serif",serif}
+.chart .pair{font:400 26px "Chakra Petch",sans-serif}
 .chart .px{font-size:26px;font-weight:500;font-variant-numeric:tabular-nums}
 .chart .sub{color:var(--mute);font-size:13px;margin-top:2px;display:flex;justify-content:space-between}
 .chart svg{display:block;width:100%;height:250px;margin-top:10px}
 .state{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(166,227,161,.15);animation:p 2.4s infinite}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(47,91,255,.25);animation:p 2.4s infinite}
 .dot.out{background:var(--warn);box-shadow:0 0 0 4px rgba(232,184,106,.15)}
 @keyframes p{50%{opacity:.45}}
 .ticker{display:flex;flex-wrap:wrap;gap:6px 34px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--mute);font-size:14px;margin-top:34px}
 .ticker b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
 section{padding:96px 0 0}
-h2{font:400 48px/1.05 "Instrument Serif",serif;letter-spacing:-.6px}
+h2{font:600 42px/1.08 "Chakra Petch",sans-serif;letter-spacing:-.6px}
 .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}
 .head p{color:var(--mute);max-width:30em}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
@@ -68,8 +69,8 @@ tr.sel td:first-child{color:var(--leaf)}
 .ev .h{text-align:right;color:var(--mute);font-size:14px}
 .ev .h b{color:var(--ink);font-weight:500}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:8px}
-.how h3{font:400 30px "Instrument Serif",serif;margin:14px 0 10px}
-.how .n{font:italic 400 22px "Instrument Serif",serif;color:var(--leaf)}
+.how h3{font:400 30px "Chakra Petch",sans-serif;margin:14px 0 10px}
+.how .n{font:italic 400 22px "Chakra Petch",sans-serif;color:var(--leaf)}
 .how p{color:#aeb4ad}
 .vault{display:grid;grid-template-columns:1fr 1fr;gap:56px;background:var(--bg2);border-radius:26px;padding:48px}
 .vault dl{display:grid;grid-template-columns:auto 1fr;gap:12px 26px;margin-top:26px;font-size:14px}
@@ -98,9 +99,9 @@ footer a:hover{color:var(--ink)}
 <body>
 <div class="wrap">
 <nav>
-  <a class="brand" href="/"><svg viewBox="0 0 24 24" fill="none"><path d="M3 15c4-9 14-9 18 0" stroke="#a6e3a1" stroke-width="2" stroke-linecap="round"/><path d="M12 21V9" stroke="#ecebe4" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7" r="2.2" fill="#ecebe4"/></svg>Tend</a>
+  <a class="brand" href="/" aria-label="Tend"><svg style="width:36px;height:36px" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg></a>
   <div class="links"><a href="#pools">Pools</a><a href="#agent">Rebalances</a><a href="#how">How it works</a><a href="#vault">Vault</a></div>
-  <a class="btn ghost" href="#vault">Deposit</a>
+  <div style="display:flex;gap:18px;align-items:center"><a href="https://x.com/tendlp" target="_blank" style="color:var(--mute)">X</a><a href="https://github.com/bigrceo/tend" target="_blank" style="color:var(--mute)">GitHub</a><a class="btn ghost" href="#vault">Deposit</a></div>
 </nav>
 
 <header>
@@ -120,7 +121,7 @@ footer a:hover{color:var(--ink)}
 <div class="ticker" id="ticker"><span>Loading live data from Elysium…</span></div>
 
 <section id="pools">
-  <div class="head"><h2>Live Uniswap v4 pools</h2><p>Read every two minutes. Tick and LP fee come from the PoolManager at 0xe2e1…23f1 when the public RPC answers, from the DEX Screener price otherwise; each row says which. Click a pool to chart it.</p></div>
+  <div class="head"><div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>Live Uniswap v4 pools</h2></div><p>Read every two minutes. Tick and LP fee come from the PoolManager at 0xe2e1…23f1 when the public RPC answers, from the DEX Screener price otherwise; each row says which. Click a pool to chart it.</p></div>
   <div class="tablewrap"><table>
     <thead><tr><th>Pool</th><th>TVL</th><th class="hide-m">Volume 24h</th><th>LP fee</th><th>Fee APR</th><th class="hide-m">Agent range</th><th class="hide-m">Time in range</th><th>Rebalances</th></tr></thead>
     <tbody id="ptb"><tr><td colspan="8" class="empty">Reading pools…</td></tr></tbody>
@@ -128,12 +129,12 @@ footer a:hover{color:var(--ink)}
 </section>
 
 <section id="agent">
-  <div class="head"><h2>Rebalance history</h2><p id="agentnote">Every recenter the agent makes, with the hedge it resizes on Hyperliquid. Until the vault is funded on mainnet, the agent runs a $100K model position per pool on live prices.</p></div>
+  <div class="head"><div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>Rebalance history</h2></div><p id="agentnote">Every recenter the agent makes, with the hedge it resizes on Hyperliquid. Until the vault is funded on mainnet, the agent runs a $100K model position per pool on live prices.</p></div>
   <div class="feed" id="feed"><div class="empty">Waiting for the first read…</div></div>
 </section>
 
 <section id="how">
-  <div class="head"><h2>How it works</h2><p>One vault per pool. The contract owns a single Uniswap v4 position; the agent can move it, never withdraw it.</p></div>
+  <div class="head"><div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>How it works</h2></div><p>One vault per pool. The contract owns a single Uniswap v4 position; the agent can move it, never withdraw it.</p></div>
   <div class="how">
     <div><div class="n">i.</div><h3>Deposit</h3><p>Send USDC, HYPE or both. You get vault shares priced on the pool, with a guard that refuses deposits if spot moved more than 2 % from the agent's reference price. Withdrawals are in kind and pro‑rata, and keep working even if the agent is switched off.</p></div>
     <div><div class="n">ii.</div><h3>Recenter</h3><p>When the tick leaves the range for two reads in a row, the agent pulls the whole position, collects the fees, swaps to the new ratio inside the same unlock and redeploys around the price. Nine tests run against the live Elysium PoolManager on a fork.</p></div>
@@ -144,7 +145,7 @@ footer a:hover{color:var(--ink)}
 <section id="vault">
   <div class="vault">
     <div>
-      <h2>USDC / HYPE vault</h2>
+      <div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>USDC / HYPE vault</h2></div>
       <p style="color:var(--mute);margin-top:14px" id="vstatus">Contract written and tested against the live Uniswap v4 PoolManager. Mainnet deployment is next, with a 25,000 USDC cap for the first week.</p>
       <dl id="vdl">
         <dt>Pool</dt><dd>USDC / WHYPE, Uniswap v4, $<span id="vtvl">—</span> TVL</dd>
@@ -167,9 +168,9 @@ footer a:hover{color:var(--ink)}
 </section>
 
 <footer>
-  <div><span class="brand" style="font-size:22px">Tend</span><div style="margin-top:6px">Automated liquidity for Uniswap v4 on Elysium.</div></div>
+  <div><span class="brand"><svg style="width:28px;height:28px" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg>Tend</span><div style="margin-top:6px">Automated liquidity for Uniswap v4 on Elysium.</div></div>
   <div id="tok" style="max-width:520px"></div>
-  <div style="display:flex;gap:24px"><a href="https://app.hyperliquid.xyz/trade/HYPE" target="_blank">Hyperliquid</a><a href="https://dexscreener.com/elysium" target="_blank">DEX Screener</a></div>
+  <div style="display:flex;gap:24px"><a href="https://x.com/tendlp" target="_blank">X</a><a href="https://github.com/bigrceo/tend" target="_blank">GitHub</a><a href="https://app.hyperliquid.xyz/trade/HYPE" target="_blank">Hyperliquid</a><a href="https://dexscreener.com/elysium" target="_blank">DEX Screener</a></div>
 </footer>
 </div>
 
@@ -198,13 +199,13 @@ function hero(){
   const X=t=>((t-t0)/Math.max(1,t1-t0))*(W-14)+2, Y=k=>H-((k-lo)/(hi-lo))*H;
   // bands: past ranges between rebalances, current range to now
   let bands='',x0=X(t0); const segs=[...evs].reverse();
-  for(const e of segs){bands+=`<rect x="${x0}" y="${Y(e.fromUpper)}" width="${Math.max(0,X(e.ts)-x0)}" height="${Y(e.fromLower)-Y(e.fromUpper)}" fill="rgba(166,227,161,.06)"/>`;x0=X(e.ts)}
+  for(const e of segs){bands+=`<rect x="${x0}" y="${Y(e.fromUpper)}" width="${Math.max(0,X(e.ts)-x0)}" height="${Y(e.fromLower)-Y(e.fromUpper)}" fill="rgba(47,91,255,.08)"/>`;x0=X(e.ts)}
   bands+=`<rect x="${x0}" y="${Y(pos.upper)}" width="${W-x0}" height="${Y(pos.lower)-Y(pos.upper)}" fill="var(--band)"/>`;
-  bands+=`<line x1="${x0}" x2="${W}" y1="${Y(pos.upper)}" y2="${Y(pos.upper)}" stroke="#a6e3a1" stroke-opacity=".5" stroke-dasharray="3 5"/><line x1="${x0}" x2="${W}" y1="${Y(pos.lower)}" y2="${Y(pos.lower)}" stroke="#a6e3a1" stroke-opacity=".5" stroke-dasharray="3 5"/>`;
+  bands+=`<line x1="${x0}" x2="${W}" y1="${Y(pos.upper)}" y2="${Y(pos.upper)}" stroke="#7d97ff" stroke-opacity=".5" stroke-dasharray="3 5"/><line x1="${x0}" x2="${W}" y1="${Y(pos.lower)}" y2="${Y(pos.lower)}" stroke="#7d97ff" stroke-opacity=".5" stroke-dasharray="3 5"/>`;
   const d=h.map((x,i)=>(i?'L':'M')+X(x[0]).toFixed(1)+' '+Y(x[1]).toFixed(1)).join(' ');
   const marks=evs.map(e=>`<circle cx="${X(e.ts)}" cy="${Y(e.tick)}" r="4.5" fill="#0a0c0b" stroke="#e8b86a" stroke-width="2"/>`).join('');
   const last=h[h.length-1];
-  $('hsvg').innerHTML=bands+`<path d="${d}" fill="none" stroke="#ecebe4" stroke-width="1.8" stroke-linejoin="round"/>`+marks+`<circle cx="${X(last[0])}" cy="${Y(last[1])}" r="4" fill="#a6e3a1"/>`;
+  $('hsvg').innerHTML=bands+`<path d="${d}" fill="none" stroke="#ecebe4" stroke-width="1.8" stroke-linejoin="round"/>`+marks+`<circle cx="${X(last[0])}" cy="${Y(last[1])}" r="4" fill="#7d97ff"/>`;
 }
 function render(){
   const pools=S.pools;

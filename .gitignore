@@ -5,3 +5,5 @@ contracts/cache
 contracts/broadcast
 .env*
 contracts/lib
+x-launch-pack/shots/*.mp4
+x-launch-pack/video/node_modules

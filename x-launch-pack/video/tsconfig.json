@@ -1,0 +1,1 @@
+{ "compilerOptions": { "jsx": "react-jsx", "module": "esnext", "moduleResolution": "bundler", "target": "es2020", "strict": false, "resolveJsonModule": true, "esModuleInterop": true, "skipLibCheck": true } }
