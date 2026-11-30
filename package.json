@@ -1,0 +1,4 @@
+{ "name": "tend", "private": true, "type": "module",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "dependencies": { "@noble/hashes": "^1.8.0" },
+  "devDependencies": { "wrangler": "^4.169.1" } }
