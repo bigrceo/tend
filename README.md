@@ -12,7 +12,8 @@ Vault + agent: deposit into a Uniswap v4 pool, the agent recenters the range whe
 
 Tests run on a fork of the real PoolManager (USDC/WHYPE hooked dynamic-fee pool):
 ```
-cd contracts && forge test --fork-url https://rpc.elysium.kinetiq.xyz   # 9 passed
+cd contracts && mkdir -p lib && git clone --depth 1 https://github.com/Uniswap/v4-core lib/v4-core && forge install foundry-rs/forge-std OpenZeppelin/openzeppelin-contracts --no-git
+forge test --fork-url https://rpc.elysium.kinetiq.xyz   # 9 passed
 ```
 Deploy (after validation only): `KEEPER=0x.. TREASURY=0x.. forge script script/Deploy.s.sol --rpc-url elysium --broadcast --private-key $PK`
 
