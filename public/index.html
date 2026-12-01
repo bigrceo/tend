@@ -97,12 +97,11 @@ footer a:hover{color:var(--ink)}
 
 section{position:relative}
 section>.head{position:relative;z-index:1}
-section::after{content:"";position:absolute;right:-40px;top:40px;width:520px;height:300px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300' viewBox='0 0 520 300'%3E%3Cg fill='none' stroke='%232f5bff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M20 290C110 40 410 40 500 290' opacity='.35'/%3E%3Cpath d='M70 290C145 90 375 90 450 290' opacity='.25'/%3E%3Cpath d='M120 290C180 140 340 140 400 290' opacity='.16'/%3E%3Cpath d='M260 290V150' opacity='.3'/%3E%3C/g%3E%3Ccircle cx='260' cy='130' r='9' fill='%232f5bff' opacity='.45'/%3E%3C/svg%3E") no-repeat;pointer-events:none;opacity:.55;z-index:0}
+#how::after{content:"";position:absolute;right:-40px;top:40px;width:520px;height:300px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300' viewBox='0 0 520 300'%3E%3Cg fill='none' stroke='%232f5bff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M20 290C110 40 410 40 500 290' opacity='.35'/%3E%3Cpath d='M70 290C145 90 375 90 450 290' opacity='.25'/%3E%3Cpath d='M120 290C180 140 340 140 400 290' opacity='.16'/%3E%3Cpath d='M260 290V150' opacity='.3'/%3E%3C/g%3E%3Ccircle cx='260' cy='130' r='9' fill='%232f5bff' opacity='.45'/%3E%3C/svg%3E") no-repeat;pointer-events:none;opacity:.55;z-index:0}
 #agent,#vault{background:linear-gradient(180deg,rgba(47,91,255,.10),rgba(47,91,255,.02));box-shadow:0 0 0 100vmax rgba(47,91,255,.05);clip-path:inset(0 -100vmax);padding-bottom:72px;margin-top:72px}
-#how::after,#vault::after{left:-60px;right:auto}
 .head h2{position:relative;padding-left:16px}
 .head h2::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:2px;background:var(--leaf2)}
-@media(max-width:700px){section::after{width:300px;height:173px;background-size:contain;right:-60px}}
+@media(max-width:700px){#how::after{width:300px;height:173px;background-size:contain;right:-60px}}
 </style>
 </head>
 <body>
