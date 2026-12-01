@@ -5,7 +5,7 @@
   "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   "durable_objects": { "bindings": [{ "name": "AGENT", "class_name": "Agent" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Agent"] }],
-  "vars": { "TOKEN_ADDRESS": "", "TICKER": "$TEND", "BUY_URL": "", "VAULT_ADDRESS": "" },
+  "vars": { "TOKEN_ADDRESS": "0x8d4a6a4e5721b47a55dd7861fe11aec0b41b7171", "TICKER": "$TEND", "BUY_URL": "", "VAULT_ADDRESS": "" },
   "routes": [{ "pattern": "tendlp.xyz", "custom_domain": true }, { "pattern": "www.tendlp.xyz", "custom_domain": true }],
   "observability": { "enabled": true }
 }
