@@ -94,6 +94,15 @@ footer a:hover{color:var(--ink)}
   h2{font-size:38px}.head{flex-direction:column;align-items:start}.wrap{padding:0 16px}
   .tablewrap{overflow-x:auto}
 }
+
+section{position:relative}
+section>.head{position:relative;z-index:1}
+section::after{content:"";position:absolute;right:-40px;top:40px;width:520px;height:300px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300' viewBox='0 0 520 300'%3E%3Cg fill='none' stroke='%232f5bff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M20 290C110 40 410 40 500 290' opacity='.35'/%3E%3Cpath d='M70 290C145 90 375 90 450 290' opacity='.25'/%3E%3Cpath d='M120 290C180 140 340 140 400 290' opacity='.16'/%3E%3Cpath d='M260 290V150' opacity='.3'/%3E%3C/g%3E%3Ccircle cx='260' cy='130' r='9' fill='%232f5bff' opacity='.45'/%3E%3C/svg%3E") no-repeat;pointer-events:none;opacity:.55;z-index:0}
+#agent,#vault{background:linear-gradient(180deg,rgba(47,91,255,.10),rgba(47,91,255,.02));box-shadow:0 0 0 100vmax rgba(47,91,255,.05);clip-path:inset(0 -100vmax);padding-bottom:72px;margin-top:72px}
+#how::after,#vault::after{left:-60px;right:auto}
+.head h2{position:relative;padding-left:16px}
+.head h2::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:2px;background:var(--leaf2)}
+@media(max-width:700px){section::after{width:300px;height:173px;background-size:contain;right:-60px}}
 </style>
 </head>
 <body>
@@ -121,7 +130,7 @@ footer a:hover{color:var(--ink)}
 <div class="ticker" id="ticker"><span>Loading live data from Elysium…</span></div>
 
 <section id="pools">
-  <div class="head"><div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>Live Uniswap v4 pools</h2></div><p>Read every two minutes. Tick and LP fee come from the PoolManager at 0xe2e1…23f1 when the public RPC answers, from the DEX Screener price otherwise; each row says which. Click a pool to chart it.</p></div>
+  <div class="head"><div><h2>Live Uniswap v4 pools</h2></div><p>Read every two minutes. Tick and LP fee come from the PoolManager at 0xe2e1…23f1 when the public RPC answers, from the DEX Screener price otherwise; each row says which. Click a pool to chart it.</p></div>
   <div class="tablewrap"><table>
     <thead><tr><th>Pool</th><th>TVL</th><th class="hide-m">Volume 24h</th><th>LP fee</th><th>Fee APR</th><th class="hide-m">Agent range</th><th class="hide-m">Time in range</th><th>Rebalances</th></tr></thead>
     <tbody id="ptb"><tr><td colspan="8" class="empty">Reading pools…</td></tr></tbody>
@@ -129,12 +138,12 @@ footer a:hover{color:var(--ink)}
 </section>
 
 <section id="agent">
-  <div class="head"><div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>Rebalance history</h2></div><p id="agentnote">Every recenter the agent makes, with the hedge it resizes on Hyperliquid. Until the vault is funded on mainnet, the agent runs a $100K model position per pool on live prices.</p></div>
+  <div class="head"><div><h2>Rebalance history</h2></div><p id="agentnote">Every recenter the agent makes, with the hedge it resizes on Hyperliquid. Until the vault is funded on mainnet, the agent runs a $100K model position per pool on live prices.</p></div>
   <div class="feed" id="feed"><div class="empty">Waiting for the first read…</div></div>
 </section>
 
 <section id="how">
-  <div class="head"><div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>How it works</h2></div><p>One vault per pool. The contract owns a single Uniswap v4 position; the agent can move it, never withdraw it.</p></div>
+  <div class="head"><div><h2>How it works</h2></div><p>One vault per pool. The contract owns a single Uniswap v4 position; the agent can move it, never withdraw it.</p></div>
   <div class="how">
     <div><div class="n">i.</div><h3>Deposit</h3><p>Send USDC, HYPE or both. You get vault shares priced on the pool, with a guard that refuses deposits if spot moved more than 2 % from the agent's reference price. Withdrawals are in kind and pro‑rata, and keep working even if the agent is switched off.</p></div>
     <div><div class="n">ii.</div><h3>Recenter</h3><p>When the tick leaves the range for two reads in a row, the agent pulls the whole position, collects the fees, swaps to the new ratio inside the same unlock and redeploys around the price. Nine tests run against the live Elysium PoolManager on a fork.</p></div>
@@ -145,7 +154,7 @@ footer a:hover{color:var(--ink)}
 <section id="vault">
   <div class="vault">
     <div>
-      <div><div class="sig"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f5bff"/><path d="M6 19.5c4.5-10 15.5-10 20 0" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M16 26V13.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="10.5" r="2.8" fill="#fff"/></svg><span>Tend</span></div><h2>USDC / HYPE vault</h2></div>
+      <div><h2>USDC / HYPE vault</h2></div>
       <p style="color:var(--mute);margin-top:14px" id="vstatus">Contract written and tested against the live Uniswap v4 PoolManager. Mainnet deployment is next, with a 25,000 USDC cap for the first week.</p>
       <dl id="vdl">
         <dt>Pool</dt><dd>USDC / WHYPE, Uniswap v4, $<span id="vtvl">—</span> TVL</dd>
